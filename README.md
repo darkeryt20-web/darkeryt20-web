@@ -1,6 +1,7 @@
 <!-- 🌌 ULTRA-MODERN DARK COSMIC ARCHITECTURE v2.5 🌌 -->
 <p align="center">
-    <img src="https://cdn.discordapp.com/banners/1391883050035581148/a_e8f19c685c7e0a87680dac3483d08a19.webp?size=300&animated=true" width="100%"/>
+    <!-- Video Banner එක 50% කට පොඩි කර මැදට කලේය -->
+    <img src="https://cdn.discordapp.com/banners/1391883050035581148/a_e8f19c685c7e0a87680dac3483d08a19.webp?size=300&animated=true" width="50%"/>
 </p>
 
 <div align="center">
@@ -16,11 +17,6 @@
     <img src="https://img.shields.io/badge/Location-Sri%20Lanka-orange?style=for-the-badge&logo=aeroflot&logoColor=white" />
   </p>
   
-  <!-- Profile Visitors Counter -->
-  <p align="center">
-    <img src="https://komarev.com/ghvc/?username=darkeryt20-web&label=SYSTEM%20ACCESSES&color=purple&style=flat-square" alt="Visitors" />
-  </p>
-
   <br />
 
   <!-- Core Terminal Interface -->
@@ -86,9 +82,7 @@
 ### 📊 MY STATISTICS & LINGUISTIC CORE
 
 <div align="center">
-  <!-- GitHub Stats Card formatted closer to your preferred layout -->
   <img src="https://github-readme-stats.vercel.app/api?username=darkeryt20-web&show_icons=true&theme=dark&count_private=true&hide_border=false&include_all_commits=true&rank_icon=github" width="48%" />
-  <!-- Most Used Languages Card matching the image reference layout -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darkeryt20-web&layout=compact&theme=dark&hide_border=false&langs_count=10" width="48%" />
 </div>
 
@@ -107,11 +101,3 @@
 </div>
 
 ---
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.github.rocks/api?type=horizontal&theme=dark" alt="Programming Quotes" />
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" width="100%"/>
-</p>
